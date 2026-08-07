@@ -1,7 +1,7 @@
 <div align="center">
   <h2> JOÃO GABRIEL FERREIRA DE MATOS </h2>
   <a href="https://github.com/JotaGFMTS">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00A8FF&center=true&vCenter=true&width=600&lines=Estudante+de+Ciência+da+Computação;Foco+em+Inteligência+Artificial;Resolução+de+Problemas;Desenvolvimento+de+Software" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00A8FF&center=true&vCenter=true&width=600&lines=Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Foco+em+Intelig%C3%AAncia+Artificial;Resolu%C3%A7%C3%A3o+de+Problemas;Desenvolvimento+de+Software" alt="Typing SVG" />
   </a>
 </div>
 
