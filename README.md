@@ -1,12 +1,12 @@
 <!-- Cabeçalho Animado (Wave) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00A8FF&height=200&section=header&text=João%20Gabriel%20F.%20de%20Matos&fontSize=40&fontAlignY=35&fontColor=ffffff&desc=Engenharia%20de%20Software%20%E2%80%A2%20IA%20%E2%80%A2%20Ciberseguran%C3%A7a&descAlignY=60&descSize=18" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00A8FF&height=200&section=header&text=João%20Gabriel%20F.%20de%20Matos&fontSize=40&fontAlignY=35&fontColor=ffffff&desc=Engenharia%20de%20Software%20%E2%80%A2%20Intelig%C3%AAncia%20Artificial&descAlignY=60&descSize=18" alt="Header" />
 </div>
 
 <!-- Efeito de Digitação -->
 <div align="center">
   <a href="https://github.com/JotaGFMTS">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00A8FF&center=true&vCenter=true&width=600&lines=Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Foco+em+Intelig%C3%AAncia+Artificial;Futuro+em+Ciberseguran%C3%A7a;Resolu%C3%A7%C3%A3o+de+Problemas" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00A8FF&center=true&vCenter=true&width=600&lines=Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Foco+em+Intelig%C3%AAncia+Artificial;Resolu%C3%A7%C3%A3o+de+Problemas;Desenvolvimento+de+Software" alt="Typing SVG" />
   </a>
 </div>
 
@@ -16,14 +16,13 @@
 <h3 align="center"> 💠 Perfil e Objetivos </h3>
 <div align="center">
   <p>
-    Estudante de <b>Ciência da Computação (4º período)</b> com perfil prático e fortemente orientado à resolução de problemas. <!--[cite: 1] --> <br>
-    Apaixonado por tecnologia e Inteligência Artificial, utilizo <b>Engenharia de Prompt</b> e <b>lógica de programação</b> <!--[cite: 1] --> <br>
-    como ferramentas para acelerar o desenvolvimento de soluções. <!--[cite: 1] -->
+    Estudante de <b>Ciência da Computação (4º período)</b> com perfil prático e fortemente orientado à resolução de problemas.<br>
+    Apaixonado por tecnologia e Inteligência Artificial, utilizo <b>Engenharia de Prompt</b> e <b>lógica de programação</b><br>
+    como ferramentas para acelerar o desenvolvimento de soluções.
   </p>
   <p>
-    Além da minha base no desenvolvimento de software, tenho o objetivo de consolidar meu futuro na <b>Cibersegurança</b>, <br>
-    aliando a proteção de sistemas à inteligência artificial. Busco sempre otimizar processos corporativos <!--[cite: 1] --> <br>
-    e continuar evoluindo de forma ágil e autodidata. <!--[cite: 1] -->
+    Busco uma oportunidade de estágio onde eu possa aplicar minha base técnica em desenvolvimento, <br>
+    otimizar processos corporativos e continuar evoluindo de forma ágil e autodidata. 
   </p>
 </div>
 
@@ -33,9 +32,9 @@
 <h3 align="center"> 🚀 Experiência e Projetos </h3>
 <div align="center">
   <p>
-    🤖 <b>Integração com IA:</b> Desenvolvimento de árvore de decisão iterativa e modificações em jogos com inteligência artificial. <!--[cite: 1] --> <br>
-    💻 <b>Desenvolvimento de Software:</b> Criação de aplicativos focados em produtividade e sistemas de agenda. <!--[cite: 1] --> <br>
-    🔧 <b>Troubleshooting & Hardware:</b> Diagnóstico avançado (ex: sistemas Dell com NVIDIA) e correção isolada guiada por IA. <!--[cite: 1] -->
+    🤖 <b>Integração com IA:</b> Desenvolvimento de árvore de decisão iterativa e modificações em jogos com inteligência artificial.<br>
+    💻 <b>Desenvolvimento de Software:</b> Criação de aplicativos focados em produtividade e sistemas de agenda.<br>
+    🔧 <b>Troubleshooting & Hardware:</b> Diagnóstico avançado (ex: sistemas Dell com NVIDIA) e correção isolada guiada por IA.
   </p>
 </div>
 
@@ -45,9 +44,9 @@
 <h3 align="center"> 📜 Qualificações e Certificações </h3>
 <div align="center">
   <p>
-    🛡️ <b>Segurança em TI</b> — Fundação Bradesco (2025) <!--[cite: 1] --> <br>
-    🧠 <b>IA Generativa: Fundamentos e Aplicações</b> — Centro Universitário Carioca (2025) <!--[cite: 1] --> <br>
-    ⚙️ <b>Fundamentos de TI: Hardware e Software</b> — Fundação Bradesco (2024) <!--[cite: 1] -->
+    🛡️ <b>Segurança em TI</b> — Fundação Bradesco (2025)<br>
+    🧠 <b>IA Generativa: Fundamentos e Aplicações</b> — Centro Universitário Carioca (2025)<br>
+    ⚙️ <b>Fundamentos de TI: Hardware e Software</b> — Fundação Bradesco (2024)
   </p>
 </div>
 
