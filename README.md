@@ -1,85 +1,38 @@
-<!-- Cabeçalho Animado (Wave) -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00A8FF&height=200&section=header&text=João%20Gabriel%20F.%20de%20Matos&fontSize=40&fontAlignY=35&fontColor=ffffff&desc=Engenharia%20de%20Software%20%E2%80%A2%20Intelig%C3%AAncia%20Artificial&descAlignY=60&descSize=18" alt="Header" />
-</div>
+# João Gabriel Ferreira de Matos
 
-<!-- Efeito de Digitação -->
-<div align="center">
-  <a href="https://github.com/JotaGFMTS">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00A8FF&center=true&vCenter=true&width=600&lines=Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Foco+em+Intelig%C3%AAncia+Artificial;Resolu%C3%A7%C3%A3o+de+Problemas;Desenvolvimento+de+Software" alt="Typing SVG" />
-  </a>
-</div>
+**Estudante de Ciência da Computação | Tecnologia, Desenvolvimento e Inovação**
 
-<br>
+## Sobre mim
 
-<!-- Seção Sobre Mim -->
-<h3 align="center"> 💠 Perfil e Objetivos </h3>
-<div align="center">
-  <p>
-    Estudante de <b>Ciência da Computação (4º período)</b> com perfil prático e fortemente orientado à resolução de problemas.<br>
-    Apaixonado por tecnologia e Inteligência Artificial, utilizo <b>Engenharia de Prompt</b> e <b>lógica de programação</b><br>
-    como ferramentas para acelerar o desenvolvimento de soluções.
-  </p>
-  <p>
-    Busco uma oportunidade de estágio onde eu possa aplicar minha base técnica em desenvolvimento, <br>
-    otimizar processos corporativos e continuar evoluindo de forma ágil e autodidata. 
-  </p>
-</div>
+Estudante do 4º período de Ciência da Computação no Centro Universitário UniCarioca, no Rio de Janeiro. Tenho interesse em desenvolvimento de software, inteligência artificial, automação, análise de dados e segurança da informação.
 
-<br>
+Desenvolvo projetos pessoais e acadêmicos para aplicar conhecimentos, explorar tecnologias e praticar a resolução de problemas. Busco minha primeira oportunidade de estágio em tecnologia.
 
-<!-- Experiência Prática -->
-<h3 align="center"> 🚀 Experiência e Projetos </h3>
-<div align="center">
-  <p>
-    🤖 <b>Integração com IA:</b> Desenvolvimento de árvore de decisão iterativa e modificações em jogos com inteligência artificial.<br>
-    💻 <b>Desenvolvimento de Software:</b> Criação de aplicativos focados em produtividade e sistemas de agenda.<br>
-    🔧 <b>Troubleshooting & Hardware:</b> Diagnóstico avançado (ex: sistemas Dell com NVIDIA) e correção isolada guiada por IA.
-  </p>
-</div>
+## Conhecimentos e ferramentas
 
-<br>
+- Python (básico): variáveis, condicionais, laços e funções.
+- JavaScript (introdutório), lógica de programação e fundamentos de TI.
+- Familiaridade prática com GitHub, Visual Studio Code, Supabase e Netlify.
+- Inteligência artificial generativa como ferramenta de apoio ao desenvolvimento.
 
-<!-- Certificações -->
-<h3 align="center"> 📜 Qualificações e Certificações </h3>
-<div align="center">
-  <p>
-    🛡️ <b>Segurança em TI</b> — Fundação Bradesco (2025)<br>
-    🧠 <b>IA Generativa: Fundamentos e Aplicações</b> — Centro Universitário Carioca (2025)<br>
-    ⚙️ <b>Fundamentos de TI: Hardware e Software</b> — Fundação Bradesco (2024)
-  </p>
-</div>
+## Projetos selecionados
 
-<br>
+| Projeto | Objetivo |
+| --- | --- |
+| [YouTube AI Analyzer](https://github.com/JotaGFMTS/Youtube-IA-Analyzer) | Transcrição e resumo de vídeos com IA. |
+| [Game Hype Streamer](https://github.com/JotaGFMTS/game-hype-streamer) | Exploração de preços e avaliações de jogos por meio de APIs. |
+| [TaskMatrix Gamificada](https://github.com/JotaGFMTS/Taskmatrix-Gamificada) | Organização de tarefas com matriz de prioridades e gamificação. |
+| [Calculadora Moderna](https://github.com/JotaGFMTS/Calculadora-Moderna-) | Prática de desenvolvimento web e interação com o usuário. |
+| Sistema web de gestão comercial (privado) | Desenvolvimento assistido por IA e implantação de uma solução para pedidos, estoque, produção e caixa. |
 
-<!-- Seção de Tecnologias -->
-<h3 align="center"> ⚙️ Tecnologias e Ferramentas </h3>
-<br>
+Os projetos representam experiências de aprendizado e aplicação prática, com apoio de ferramentas de IA quando utilizadas. As tecnologias empregadas nos projetos não implicam domínio avançado.
 
-<div align="center">
-  <!-- Linguagens e Web -->
-  <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/></a>
-  <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" target="_blank"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/></a>
-  <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" target="_blank"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/></a>
-  <a href="https://www.python.org/" target="_blank"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/></a>
-  <br><br>
-  <!-- IA -->
-  <a href="https://gemini.google.com/" target="_blank"><img src="https://img.shields.io/badge/Google_Gemini-1A73E8?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/></a>
-  <a href="https://claude.ai/" target="_blank"><img src="https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/></a>
-</div>
+## Cursos complementares
 
-<br><br>
+- IA Generativa: Fundamentos e Aplicações — Centro Universitário Carioca (2025).
+- Segurança em Tecnologia da Informação — Fundação Bradesco (2025).
+- Fundamentos de TI: Hardware e Software — Fundação Bradesco (2024).
 
-<!-- Seção de Contatos -->
-<h3 align="center"> 🔗 Conexões </h3>
-<div align="center">
-  <a href="https://www.linkedin.com/in/joaogabriel-comp/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:joaogabrielferrira74@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</div>
+## Contato
 
-<br>
-
-<!-- Rodapé Animado (Wave) -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00A8FF&height=80&section=footer" alt="Footer" />
-</div>
+[LinkedIn](https://www.linkedin.com/in/joaogabriel-comp/)
